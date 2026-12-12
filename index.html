@@ -1,0 +1,87 @@
+<!DOCTYPE html><html lang="vi"><head><meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Delivering Happiness #10 Blended — Cổng Tài Liệu</title>
+<style>
+:root {
+  --bg: #f7f8fb;
+  --card: #ffffff;
+  --ink: #1e293b;
+  --muted: #64748b;
+  --accent: #0f766e;
+  --primary: #0f766e;
+  --primary-dark: #0f172a;
+  --accent-soft: #ccfbf1;
+  --warm: #b45309;
+  --warm-soft: #fef3c7;
+  --border: #e2e8f0;
+}
+* { box-sizing: border-box; }
+body { margin: 0; font-family: "Segoe UI", system-ui, -apple-system, sans-serif; background: var(--bg); color: var(--ink); line-height: 1.62; }
+header.top-bar { background: linear-gradient(135deg, #0f172a, #0f766e); color: #fff; padding: 28px 24px 20px; }
+header.top-bar h1 { margin: 0 0 8px; font-size: 24px; }
+header.top-bar p { margin: 0; opacity: 0.9; font-size: 14px; }
+.tab-nav { display: flex; flex-wrap: wrap; gap: 8px; background: #fff; border-bottom: 1px solid var(--border); padding: 12px 24px; position: sticky; top: 0; z-index: 10; }
+.tab-btn { border: 1px solid var(--border); background: #f8fafc; color: var(--ink); padding: 10px 16px; border-radius: 8px; cursor: pointer; font-weight: 600; font-size: 14px; }
+.tab-btn.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+main { max-width: 1120px; margin: 24px auto; padding: 0 20px 48px; }
+.tab-panel { display: none; }
+.tab-panel.active { display: block; }
+.part-card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 20px 22px; margin-bottom: 18px; box-shadow: 0 1px 3px rgba(15,23,42,0.04); }
+.part-card h3 { margin-top: 0; color: #0f172a; font-size: 18px; border-bottom: 1px solid var(--border); padding-bottom: 8px; }
+.part-range { font-size: 13px; color: var(--muted); font-weight: 500; margin-left: 8px; }
+.lesson-block { padding: 10px 12px; border-left: 3px solid var(--accent); background: #f8fafc; margin-bottom: 10px; border-radius: 0 8px 8px 0; }
+.block-head { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-bottom: 4px; }
+.ts-badge { background: var(--accent-soft); color: var(--accent); font-size: 12px; font-weight: 700; padding: 2px 8px; border-radius: 999px; }
+.act-badge { background: #e2e8f0; color: #334155; font-size: 12px; padding: 2px 8px; border-radius: 999px; }
+.sub-box { margin-top: 12px; padding: 12px 14px; border-radius: 8px; background: #f8fafc; border: 1px solid var(--border); }
+.sub-box h4 { margin: 0 0 6px; font-size: 14px; color: #0f172a; }
+.sub-box ul { margin: 0; padding-left: 18px; }
+.insight-box { background: #f0fdfa; border-color: #99f6e4; }
+.quote-box { background: #fffbeb; border-color: #fde68a; }
+.res-box { background: #eef2ff; border-color: #c7d2fe; }
+.ts-inline { font-family: Consolas, monospace; font-size: 12px; color: var(--muted); }
+.slide-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; margin: 12px 0 14px; }
+.slide-card { margin: 0; border: 1px solid var(--border); border-radius: 8px; overflow: hidden; background: #fff; }
+.slide-card img { width: 100%; height: auto; display: block; }
+.slide-card figcaption { padding: 6px 8px; font-size: 12px; color: var(--muted); }
+.hero-card { background: linear-gradient(135deg, #ecfdf5, #eff6ff); border: 1px solid #a7f3d0; border-radius: 12px; padding: 22px; margin-bottom: 18px; }
+.eyebrow { display: inline-block; font-size: 11px; font-weight: 700; letter-spacing: 0.08em; color: var(--accent); background: #fff; padding: 3px 10px; border-radius: 999px; margin-bottom: 8px; }
+.kpi-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; margin-top: 14px; }
+.kpi { background: #fff; border: 1px solid var(--border); border-radius: 10px; padding: 12px; }
+.kpi strong { display: block; color: var(--accent); font-size: 15px; }
+.kpi span { font-size: 13px; color: var(--muted); }
+.quote-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 12px; }
+.lp-quote { margin: 0; padding: 14px; background: #fffbeb; border-left: 4px solid var(--warm); border-radius: 6px; }
+.lp-quote p { margin: 0 0 6px; font-style: italic; }
+.lp-quote footer { font-size: 12px; color: var(--muted); }
+.post-draft { border: 1px dashed #94a3b8; border-radius: 10px; padding: 14px 16px; margin-top: 12px; background: #fcfcfd; }
+.post-draft h4 { margin-top: 0; color: var(--accent); }
+.transcript-toolbar { margin: 16px 0; padding: 12px 16px; background: #f8fafc; color: var(--ink); border: 1px solid var(--border); border-radius: 10px; display: flex; flex-direction: column; gap: 10px; }
+.toolbar-btn { background: var(--primary); color: #fff; border: none; border-radius: 8px; padding: 8px 14px; font-weight: 600; cursor: pointer; font-size: 13px; }
+.toolbar-btn.secondary { background: #e2e8f0; color: #0f172a; }
+.transcript-search-input { padding: 8px 12px; border: 1px solid #94a3b8; border-radius: 8px; min-width: 240px; font-size: 13px; }
+details.transcript-accordion { background: #fff; border: 1px solid var(--border); border-radius: 10px; padding: 10px 14px; margin-bottom: 10px; }
+details.transcript-accordion > summary { cursor: pointer; font-weight: 600; color: #0f172a; }
+.transcript-line { margin: 4px 0; font-size: 13.5px; }
+.t-ts { font-family: Consolas, monospace; font-size: 12px; color: var(--muted); margin-right: 6px; }
+table.data-table { width: 100%; border-collapse: collapse; font-size: 13px; margin: 12px 0; background: #fff; }
+table.data-table th, table.data-table td { border: 1px solid var(--border); padding: 8px 10px; text-align: left; vertical-align: top; }
+table.data-table th { background: #f1f5f9; font-weight: 700; }
+    @media print {
+      .tab-nav, .no-print { display: none !important; }
+      .tab-panel { display: block !important; page-break-before: always; }
+      .tab-panel:first-of-type { page-break-before: auto; }
+      .part-card { break-inside: avoid; }
+    }
+</style></head>
+<body><header class="top-bar"><h1>Delivering Happiness #10 Blended (30/10 &amp; 01/11/2026)</h1>
+<p>Cổng tài liệu 3 Tab: Buổi Online · Buổi Offline · Chất liệu DHM11 Hà Nội (17/01/2027)</p></header>
+<main>
+  <div class="part-card">
+    <h3>Chọn ấn bản tài liệu</h3>
+    <ul>
+      <li><a href="facilitator_edition.html"><strong>Ấn bản Học tập &amp; Chia sẻ 3 Tab (HTML)</strong></a> — <a href="facilitator_edition.pdf">Tải PDF A4</a></li>
+      <li><a href="master_guide.html"><strong>Cẩm nang Chuyên sâu Toàn văn (Bảo vệ mã PIN — HTML)</strong></a> — <a href="master_guide.pdf">Tải PDF A4</a></li>
+    </ul>
+  </div>
+</main></body></html>

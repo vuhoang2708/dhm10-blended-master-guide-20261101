@@ -1,0 +1,15 @@
+# Block raw media, private plaintext, backups, and secrets
+*.m4a
+*.mp3
+*.wav
+*.mp4
+*.mov
+*.bak*
+.env*
+raw_part_*
+refined_part_*
+transcript_full_*
+*_plain.html
+_private_plain/
+second_brain_preview/
+chunks/
